@@ -1,0 +1,39 @@
+/* Favourites Page Netflix Style */
+.favourites-container {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #232323 60%, #141414 100%);
+  color: #fff;
+  padding: 40px 0;
+}
+.favourites-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+  letter-spacing: 2px;
+}
+.favourites-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  justify-content: center;
+}
+
+
+.favourites{
+    display: flex;
+    justify-content: center;
+
+}
+.favourites-empty{
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+    background-color: #232323;
+    width: 600px;
+    padding: 70px 0px;
+    border-radius: 15px;
+    color: #e50914;
+
+
+}
+

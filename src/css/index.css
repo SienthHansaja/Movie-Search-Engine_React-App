@@ -1,0 +1,15 @@
+/* Index Netflix Style */
+body {
+  margin: 0;
+  background: #141414;
+  color: #fff;
+  font-family: 'Netflix Sans', 'Arial', sans-serif;
+}
+::-webkit-scrollbar {
+  width: 8px;
+  background: #232323;
+}
+::-webkit-scrollbar-thumb {
+  background: #e50914;
+  border-radius: 8px;
+}

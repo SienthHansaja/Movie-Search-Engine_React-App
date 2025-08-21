@@ -1,0 +1,35 @@
+/* App Netflix Style */
+.app-container {
+  min-height: 100vh;
+  background: #141414;
+  color: #fff;
+  font-family: 'Netflix Sans', 'Arial', sans-serif;
+}
+.navbar {
+  background: #181818;
+  padding: 18px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+.navbar-logo {
+  font-size: 2rem;
+  font-weight: 900;
+  color: #e50914;
+  letter-spacing: 2px;
+}
+.navbar-links {
+  display: flex;
+  gap: 32px;
+}
+.navbar-links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+.navbar-links a:hover {
+  color: #e50914;
+}
